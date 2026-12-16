@@ -1,51 +1,246 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Touch Blocker</title>
-    <style>
-        body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
-        h1 { color: #1a1a2e; }
-        h2 { color: #10b981; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Touch Blocker – Privacy Policy / Política de privacidad</title>
+  <meta name="description" content="Privacy policy of the Touch Blocker app by DanxDev. Política de privacidad de la app Touch Blocker de DanxDev.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0F172A">
+  <style>
+    :root {
+      --background: #0F172A;
+      --surface: #1E293B;
+      --divider: #334155;
+      --text-primary: #F3F4F6;
+      --text-secondary: #9CA3AF;
+      --primary: #059669;
+      --accent: #10B981;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text-primary);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--divider);
+    }
+    .brand { font-weight: 700; font-size: 20px; }
+    .brand small { display: block; font-weight: 400; font-size: 14px; color: var(--text-secondary); }
+    .lang { display: flex; gap: 6px; }
+    .lang button {
+      font: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+      background: var(--surface);
+      border: 1px solid var(--divider);
+      border-radius: 999px;
+      padding: 6px 14px;
+      cursor: pointer;
+    }
+    .lang button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #FFFFFF; }
+    .lang button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    article { padding-top: 8px; }
+    article + article { margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--divider); }
+    h1 { font-size: 28px; line-height: 1.25; margin: 20px 0 6px; }
+    .updated { color: var(--text-secondary); margin: 0 0 20px; font-size: 14px; }
+    h2 { font-size: 19px; margin: 32px 0 8px; color: var(--accent); }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--divider);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+    .card p { margin: 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85em;
+      color: var(--text-secondary);
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--accent); overflow-wrap: anywhere; }
+    footer { margin-top: 48px; color: var(--text-secondary); font-size: 14px; }
+    .js [data-lang][hidden] { display: none; }
+    .js article + article { margin-top: 0; padding-top: 8px; border-top: 0; }
+  </style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p><strong>Touch Blocker - Bloqueo táctil</strong><br>
-    Last updated: September 25, 2026</p>
+  <div class="wrap">
+    <header>
+      <div class="brand">Touch Blocker<small>DanxDev</small></div>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-pressed="true">English</button>
+        <button type="button" data-set-lang="es" aria-pressed="false">Español</button>
+      </div>
+    </header>
 
-    <h2>1. Information We Collect</h2>
-    <p>Touch Blocker does not collect any personal information directly. However, our app uses Google AdMob to display advertisements, which may collect certain data as described below.</p>
+    <!-- ===================== ENGLISH ===================== -->
+    <article data-lang="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 16, 2026</p>
 
-    <h2>2. Third-Party Services</h2>
-    <p>We use Google AdMob to serve ads. AdMob may collect and use data including:</p>
-    <ul>
-        <li>Device identifiers (Advertising ID)</li>
-        <li>IP address</li>
-        <li>Usage data for ad personalization</li>
-    </ul>
-    <p>For more information, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+      <p>This Privacy Policy describes how the Android app <strong>Touch Blocker</strong> (package <code>com.danxdev.touchblocker</code>), published by DanxDev (“we”, “us”), handles information.</p>
 
-    <h2>3. Permissions Used</h2>
-    <p>Our app requests the following permissions:</p>
-    <ul>
-        <li><strong>SYSTEM_ALERT_WINDOW:</strong> Required to display the floating lock bubble over other apps.</li>
-        <li><strong>FOREGROUND_SERVICE:</strong> Required to keep the lock service running while you use other apps.</li>
-        <li><strong>INTERNET:</strong> Required to load advertisements.</li>
-        <li><strong>VIBRATE:</strong> Used for haptic feedback when locking/unlocking.</li>
-    </ul>
+      <div class="card">
+        <p><strong>Summary:</strong> Touch Blocker shows a floating bubble that blocks touches on the screen, for example while you watch a video. It works entirely on your phone: the app has no server of its own and we do not receive any personal data. It does not read what is shown on your screen or what you do in other apps. The app shows ads through Google AdMob, which may collect device data as described below. You can remove the ads with a one-time purchase.</p>
+      </div>
 
-    <h2>4. Data Retention</h2>
-    <p>Touch Blocker does not store any personal data on our servers. Any data collected by AdMob is subject to Google's data retention policies.</p>
+      <h2>1. What the bubble does</h2>
+      <p>With your permission, the app draws a floating bubble and, while the screen is locked, a transparent layer over other apps that blocks touches. The app does not read, record or capture the content of your screen, your touches or the apps you use.</p>
 
-    <h2>5. Children's Privacy</h2>
-    <p>Our app is not directed to children under 13. We do not knowingly collect personal information from children.</p>
+      <h2>2. Information stored on your device</h2>
+      <p>The app saves only the following, in its private storage on your device:</p>
+      <ul>
+        <li>your settings: language, the position of the bubble and whether long press is needed to unlock;</li>
+        <li>technical values used by the app, such as how many times you have locked the screen or turned the bubble off (to decide when to ask for a rating and when to show ads), when the last ad was shown and whether you bought “Remove ads”.</li>
+      </ul>
+      <p>This information is not sent to us. It is deleted when you clear the app’s data or uninstall it. If you have enabled your device’s backup service, Android may include your settings in your device backup, which is managed by Google. We do not have access to that backup.</p>
 
-    <h2>6. Changes to This Policy</h2>
-    <p>We may update this privacy policy from time to time. We will notify users of any changes by updating the date at the top of this page.</p>
+      <h2>3. Advertising (Google AdMob)</h2>
+      <p>Unless you bought “Remove ads”, the app shows a banner ad, an ad when the app is opened and, from the third time on, an ad when you turn the bubble off, provided by Google AdMob. Ads are shown only in the app’s own screen, never over other apps. To show and measure ads, Google may collect and process information such as:</p>
+      <ul>
+        <li>device identifiers, including the advertising ID;</li>
+        <li>approximate location derived from the IP address;</li>
+        <li>interactions with the ads and the app;</li>
+        <li>diagnostic, performance and crash data.</li>
+      </ul>
+      <p>This information is collected and processed by Google, not by us, and it is encrypted in transit. You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings (Settings › Google › Ads, or Settings › Privacy › Ads, depending on the device). More information: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
 
-    <h2>7. Contact Us</h2>
-    <p>If you have questions about this privacy policy, contact us at: daniel507xdz@gmail.com</p>
+      <h2>4. Consent (EEA, United Kingdom and Switzerland)</h2>
+      <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the app uses Google’s User Messaging Platform (UMP) to ask for your consent before showing ads. You can change your choice at any time on the app’s main screen under “Ad privacy”.</p>
+
+      <h2>5. “Remove ads” purchase</h2>
+      <p>The app offers a one-time purchase that removes all ads. Payments are processed entirely by Google Play. We do not receive or store your payment information; the app only checks with Google Play whether the purchase is active (also with the “Restore purchase” button).</p>
+
+      <h2>6. Permissions</h2>
+      <ul>
+        <li><strong>Display over other apps</strong> (<code>SYSTEM_ALERT_WINDOW</code>): needed to show the floating bubble and the layer that blocks touches. This is the core function of the app.</li>
+        <li><strong>Foreground service</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>) and <strong>notifications</strong> (<code>POST_NOTIFICATIONS</code>): keep the bubble working while you use other apps and show the ongoing notification that Android requires.</li>
+        <li><strong>Vibration</strong> (<code>VIBRATE</code>): a short vibration when the screen is locked or unlocked.</li>
+        <li><strong>Internet</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) and <strong>advertising ID</strong> (<code>AD_ID</code>): used only by Google AdMob and Google Play to show ads and handle the purchase.</li>
+        <li><strong>Background work</strong> (<code>WAKE_LOCK</code>, added by Android’s WorkManager library, which the Google ads SDK uses): lets the ads SDK finish its own tasks.</li>
+      </ul>
+      <p>The app does not request access to your location (GPS), contacts, photos, camera, microphone, calendar or accessibility services.</p>
+
+      <h2>7. Children</h2>
+      <p>Touch Blocker is not directed to children under 13, and we do not knowingly collect personal information from children.</p>
+
+      <h2>8. Changes to this policy</h2>
+      <p>If we change how the app handles information, we will update this policy and the “Last updated” date above before publishing that version.</p>
+
+      <h2>9. Contact</h2>
+      <p>If you have any questions about this policy, please write to <a href="mailto:danxdev.support@gmail.com">danxdev.support@gmail.com</a>.</p>
+    </article>
+
+    <!-- ===================== ESPAÑOL ===================== -->
+    <article data-lang="es" lang="es">
+      <h1>Política de privacidad</h1>
+      <p class="updated">Última actualización: 16 de diciembre de 2026</p>
+
+      <p>Esta Política de privacidad describe cómo la aplicación para Android <strong>Touch Blocker</strong> (paquete <code>com.danxdev.touchblocker</code>), publicada por DanxDev («nosotros»), trata la información.</p>
+
+      <div class="card">
+        <p><strong>Resumen:</strong> Touch Blocker muestra una burbuja flotante que bloquea los toques de la pantalla, por ejemplo mientras mira un video. Funciona por completo en su teléfono: no tenemos un servidor propio y no recibimos ningún dato personal. No lee lo que aparece en la pantalla ni lo que hace en otras aplicaciones. La aplicación muestra anuncios de Google AdMob, que puede recopilar datos del dispositivo como se describe abajo. Puede quitar los anuncios con una compra única.</p>
+      </div>
+
+      <h2>1. Qué hace la burbuja</h2>
+      <p>Con su permiso, la aplicación dibuja una burbuja flotante y, mientras la pantalla está bloqueada, una capa transparente encima de las demás aplicaciones que bloquea los toques. La aplicación no lee, graba ni captura el contenido de la pantalla, sus toques ni las aplicaciones que usa.</p>
+
+      <h2>2. Información guardada en su dispositivo</h2>
+      <p>La aplicación guarda únicamente lo siguiente, en su almacenamiento privado dentro del dispositivo:</p>
+      <ul>
+        <li>sus ajustes: idioma, la posición de la burbuja y si hace falta una pulsación larga para desbloquear;</li>
+        <li>valores técnicos que usa la aplicación, como cuántas veces bloqueó la pantalla o desactivó la burbuja (para decidir cuándo invitarle a calificar y cuándo mostrar anuncios), cuándo se mostró el último anuncio y si compró «Quitar anuncios».</li>
+      </ul>
+      <p>Esta información no se nos envía. Se elimina al borrar los datos de la aplicación o al desinstalarla. Si usted activó la copia de seguridad del dispositivo, Android puede incluir sus ajustes en esa copia, que administra Google. Nosotros no tenemos acceso a ella.</p>
+
+      <h2>3. Publicidad (Google AdMob)</h2>
+      <p>Salvo que haya comprado «Quitar anuncios», la aplicación muestra un anuncio de banner, un anuncio al abrir la aplicación y, a partir de la tercera vez, un anuncio al desactivar la burbuja, proporcionados por Google AdMob. Los anuncios solo se muestran en la pantalla de la propia aplicación, nunca encima de otras aplicaciones. Para mostrar y medir los anuncios, Google puede recopilar y tratar información como:</p>
+      <ul>
+        <li>identificadores del dispositivo, incluido el ID de publicidad;</li>
+        <li>ubicación aproximada obtenida de la dirección IP;</li>
+        <li>interacciones con los anuncios y con la aplicación;</li>
+        <li>datos de diagnóstico, rendimiento y fallas.</li>
+      </ul>
+      <p>Esta información la recopila y trata Google, no nosotros, y viaja encriptada. Puede restablecer o eliminar su ID de publicidad, o desactivar los anuncios personalizados, en los ajustes del dispositivo (Ajustes › Google › Anuncios, o Ajustes › Privacidad › Anuncios, según el dispositivo). Más información: <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noopener">Cómo usa Google la información de sitios o aplicaciones que utilizan sus servicios</a> y la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener">Política de Privacidad de Google</a>.</p>
+
+      <h2>4. Consentimiento (EEE, Reino Unido y Suiza)</h2>
+      <p>Si usted se encuentra en el Espacio Económico Europeo, el Reino Unido o Suiza, la aplicación usa la Plataforma de Mensajes para Usuarios (UMP) de Google para pedir su consentimiento antes de mostrar anuncios. Puede cambiar su elección en cualquier momento en la pantalla principal de la aplicación, en «Privacidad de los anuncios».</p>
+
+      <h2>5. Compra «Quitar anuncios»</h2>
+      <p>La aplicación ofrece una compra única que quita todos los anuncios. Los pagos los procesa por completo Google Play. Nosotros no recibimos ni guardamos sus datos de pago; la aplicación solo consulta a Google Play si la compra está activa (también con el botón «Restaurar compra»).</p>
+
+      <h2>6. Permisos</h2>
+      <ul>
+        <li><strong>Mostrar sobre otras aplicaciones</strong> (<code>SYSTEM_ALERT_WINDOW</code>): necesario para mostrar la burbuja flotante y la capa que bloquea los toques. Es la función principal de la aplicación.</li>
+        <li><strong>Servicio en primer plano</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>) y <strong>notificaciones</strong> (<code>POST_NOTIFICATIONS</code>): mantienen la burbuja funcionando mientras usa otras aplicaciones y muestran la notificación permanente que exige Android.</li>
+        <li><strong>Vibración</strong> (<code>VIBRATE</code>): una vibración corta al bloquear o desbloquear la pantalla.</li>
+        <li><strong>Internet</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) e <strong>ID de publicidad</strong> (<code>AD_ID</code>): los usan únicamente Google AdMob y Google Play para mostrar anuncios y gestionar la compra.</li>
+        <li><strong>Trabajo en segundo plano</strong> (<code>WAKE_LOCK</code>, lo añade la biblioteca WorkManager de Android, que usa el SDK de anuncios de Google): permite que el SDK de anuncios termine sus propias tareas.</li>
+      </ul>
+      <p>La aplicación no solicita acceso a su ubicación (GPS), contactos, fotos, cámara, micrófono, calendario ni servicios de accesibilidad.</p>
+
+      <h2>7. Menores de edad</h2>
+      <p>Touch Blocker no está dirigida a menores de 13 años y no recopilamos a sabiendas información personal de menores.</p>
+
+      <h2>8. Cambios en esta política</h2>
+      <p>Si cambiamos la forma en que la aplicación trata la información, actualizaremos esta política y la fecha de «Última actualización» antes de publicar esa versión.</p>
+
+      <h2>9. Contacto</h2>
+      <p>Si tiene preguntas sobre esta política, escriba a <a href="mailto:danxdev.support@gmail.com">danxdev.support@gmail.com</a>.</p>
+    </article>
+
+    <footer>© 2026 DanxDev</footer>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      var articles = document.querySelectorAll('article[data-lang]');
+      var buttons = document.querySelectorAll('[data-set-lang]');
+
+      function show(lang) {
+        if (lang !== 'es') lang = 'en';
+        for (var i = 0; i < articles.length; i++) {
+          articles[i].hidden = articles[i].getAttribute('data-lang') !== lang;
+        }
+        for (var j = 0; j < buttons.length; j++) {
+          buttons[j].setAttribute('aria-pressed', String(buttons[j].getAttribute('data-set-lang') === lang));
+        }
+        root.lang = lang;
+        document.title = lang === 'es'
+          ? 'Touch Blocker – Política de privacidad'
+          : 'Touch Blocker – Privacy Policy';
+      }
+
+      // Idioma inicial: ?lang=es / ?lang=en, o el idioma del navegador.
+      var param = (location.search.match(/[?&]lang=(en|es)\b/) || [])[1];
+      var browser = (navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+      show(param || browser);
+
+      for (var k = 0; k < buttons.length; k++) {
+        buttons[k].addEventListener('click', function () {
+          show(this.getAttribute('data-set-lang'));
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
